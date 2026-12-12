@@ -210,9 +210,11 @@
   /* AdSense: the script only after you set adsenseClient in config.js */
   function ads() {
     var client = String(CFG.adsenseClient || '').trim(); if (!client) return;
-    var s = document.createElement('script'); s.async = true; s.crossOrigin = 'anonymous';
-    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(client);
-    document.head.appendChild(s);
+    if (!document.querySelector('script[src*="adsbygoogle.js"]')) {
+      var s = document.createElement('script'); s.async = true; s.crossOrigin = 'anonymous';
+      s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(client);
+      document.head.appendChild(s);
+    }
     var box = document.getElementById('adbox'), slot = String(CFG.adsenseSlot || '').trim();
     if (!box) return;
     if (!slot) { var w = box.closest('[data-needs=ads]'); if (w) w.hidden = true; return; } // auto ads only
