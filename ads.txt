@@ -1,0 +1,2 @@
+# AdSense: replace pub-0000000000000000 with your publisher ID and remove the "#" at the start of the next line.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
