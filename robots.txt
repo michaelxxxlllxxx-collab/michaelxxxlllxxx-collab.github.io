@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://michaelxxxlllxxx-collab.github.io/sitemap.xml

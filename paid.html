@@ -1,38 +1,33 @@
 <!doctype html>
-<html lang="uk">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Pixel World</title>
+<title>Payment — Pixel World</title>
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="site.css">
 <script src="config.js"></script>
 </head>
 <body data-page="paid">
 <header class="top">
-  <a class="brand" href="./">PIXEL WORLD</a>
-  <nav class="langs" aria-label="Language">
-    <button type="button" data-l="uk" aria-pressed="false">UA</button>
-    <button type="button" data-l="ru" aria-pressed="false">RU</button>
-    <button type="button" data-l="en" aria-pressed="false">EN</button>
-  </nav>
+  <a class="brand" href="https://michaelxxxlllxxx-collab.github.io/">PIXEL WORLD</a>
 </header>
-<main>
-  <section class="win">
-    <h1 class="bar" data-t="paidT"></h1>
-    <div class="in">
-      <p id="st" data-t="paidWait" role="status" aria-live="polite"></p>
-      <div id="codebox" hidden>
-        <div class="code" id="code"></div>
-        <p data-t="paidSave"></p>
-      </div>
-      <div class="ctas">
-        <a class="btn play" href="play.html">▶ <span data-t="play"></span></a>
-        <a class="btn" href="./" data-t="back"></a>
-      </div>
+<main id="main">
+<section class="win">
+  <h1 class="bar" data-t="title">Payment</h1>
+  <div class="in">
+    <p id="st" data-t="wait" role="status" aria-live="polite">Checking the payment…</p>
+    <div id="codebox" hidden>
+      <div class="code" id="code"></div>
+      <p data-t="save"></p>
     </div>
-  </section>
+    <div class="ctas">
+      <a class="btn play" href="play.html" data-play>▶ <span data-t="play">Play</span></a>
+      <a class="btn" href="./" data-home data-t="home">Home</a>
+    </div>
+  </div>
+</section>
 </main>
 <script src="site.js"></script>
 </body>
